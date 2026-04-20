@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MANNAM ARJUN Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <nav>
+    <h2>Arjun</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h1>MANNAM ARJUN</h1>
+  <p>Aspiring Full Stack Developer</p>
+  <p class="tagline">Building scalable web applications and solving real-world problems with code</p>
+  <a href="resume.pdf" download class="btn">Download Resume</a>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a Computer Science student passionate about full stack development and problem-solving.
+    I enjoy building web applications using modern technologies like React and Spring Boot.
+    I have worked on projects such as ride-booking systems and food donation platforms.
+    My goal is to become a skilled software engineer and contribute to impactful tech solutions.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>Python</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>React</span>
+    <span>Spring Boot</span>
+    <span>MySQL</span>
+    <span>TypeScript</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project">
+    <h3>SRM Placement Compass</h3>
+    <p>A web-based platform designed to help students prepare for placements with structured guidance and tracking.</p>
+    <p><strong>Tech:</strong> React, TypeScript </p>
+  </div>
+
+  <div class="project">
+    <h3>Food Donation System</h3>
+    <p>A platform connecting donors with NGOs to reduce food wastage and help people in need.</p>
+    <p><strong>Tech:</strong> MySQL, Java</p>
+  </div>
+
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: arjunmannnam@gmail.com</p>
+  <p><a href="https://www.linkedin.com/in/mannam-arjun-34b6a22a6" target="_blank">LinkedIn</a></p>
+  <p><a href="https://github.com/Arjunmannam" target="_blank">GitHub</a></p>
+</section>
+
+<footer>
+  <p>© 2026 MANNAM ARJUN</p>
+</footer>
+
+</body>
+</html>
+
+/* ================= CSS ================= */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+header {
+  background: #020617;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.tagline {
+  color: #38bdf8;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #38bdf8;
+  color: black;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.skills span {
+  display: inline-block;
+  background: #1e293b;
+  margin: 5px;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+.project {
+  background: #1e293b;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+}
